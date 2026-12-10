@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @fo-builds
+/src/backend/database.py      @fo-builds
+/src/backend/routers/auth.py  @fo-builds
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @fo-builds
